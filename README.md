@@ -1,3 +1,4 @@
+## extenciones de vs code Database Client
 ## makemigration
 ## migrate
 ## createsuperuser
